@@ -1,3 +1,11 @@
+## 1.0.0-rc01
+
+* [BROWSER-38](https://jira.graphfoundation.org/browse/BROWSER-38) - Add jest-bamboo-reporter for Bamboo integration
+* [BROWSER-39](https://jira.graphfoundation.org/browse/BROWSER-39) - Browser should only offer supported connected protocols
+* [BROWSER-40](https://jira.graphfoundation.org/browse/BROWSER-40) - ONgDB default credentials should be used
+* [BROWSER-42](https://jira.graphfoundation.org/browse/BROWSER-42) - Update Jest Snapshots and Test Validations following changes to remove marks and names
+
+
 ## 1.0.0-beta01
 
 * [BROWSER-23](https://jira.graphfoundation.org/browse/BROWSER-23) - Improve ONgDB icon for Sidebar
